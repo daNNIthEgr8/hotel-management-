@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Start Your Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="signup-nav">
+        <a id= "home" href="index.html">Home</a>
+        <a id="hostels" href="hostels.html">Hostels</a>
+        <a id="login" href="login.html">Login</a>
+        <a id="signup" href="signup.html">Sign Up</a>
+        <a id="admin" href="admin.html">Admin</a>
+    </nav>
+
+    <div class="signup-container">
+        <div class="join-adventure">
+            <h1><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+                    <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+                    </svg>HostelHub</h1>
+            <h2>Join the Adventure</h2>
+            <p>Create your account and start exploring</p>
+        </div>
+        <div class="signup-box">
+            <h2>Sign Up</h2>
+            <p>Create your HostelHub account in just a few steps</p>
+            <form class="signup-form">
+                Full Name<input type="text" placeholder="Enter your full name" id="name">
+                Email Address<input type="text" placeholder="enter@example.com" id="email">
+                Phone Number<input type="text" placeholder="+234 XXXXXXXXXX" id="phone">
+                Password<input type="password" placeholder="Create a strong password" id="signup-password">
+                Confirm Password<input type="password" placeholder="Confirm your password" id="confirm-password">
+                        <input type="submit" value="Create Account" id="signup-btn">
+            </form>
+            <p id="login-p">Already have an account? <a href="login.html" id="login-link">Sign in here</a></p>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>
